@@ -1,0 +1,71 @@
+.card {
+  width: 240px;
+  height: 140px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.title {
+  color: #6b7280;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 36px;
+  color: #1f2937;
+}
+
+/* .icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #eef4ff;
+  color: #3b82f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+} */
+
+.card-body {
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.growth {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.text {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.progress {
+  margin-top: 18px;
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 82%;
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #4f46e5);
+  border-radius: 20px;
+}

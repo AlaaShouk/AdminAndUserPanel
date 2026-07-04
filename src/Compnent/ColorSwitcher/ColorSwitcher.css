@@ -1,0 +1,33 @@
+.color-box {
+
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 280px;
+  box-shadow: 0 3px 10px rgba(0,0,0,.1);
+  height: 65px;
+}
+
+.color-box h4 {
+  margin-bottom: 9px;
+}
+
+.color-list {
+  display: flex;
+  gap: 10px;
+}
+
+.color-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+}
+.save-btn {
+  width: 39px;
+  height: 32px;
+  border-radius: 55%;
+  border: none;
+  cursor: pointer;
+}
